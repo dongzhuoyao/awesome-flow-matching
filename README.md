@@ -274,6 +274,10 @@ ICLR 2024. [[Paper](https://openreview.net/forum?id=WhZoCLRWYJ)]
 
 # Applications
 
+**SAVE: A Generalizable Framework for Multi-Condition Single-Cell Generation with Gene Block Attention**\
+*Jiahao Li, Jiayi Dong, Peng Ye, Xiaochi Zhou, Haohai Lu, Fei Wang*\
+ICLR 2026. [[Paper](https://arxiv.org/abs/2604.16776)] [[OpenReview](https://openreview.net/forum?id=l7QEoK4uDP)] [[Code](https://github.com/fdu-wangfeilab/sc-save)] [[Project](https://save.argonx.dev)]
+
 **Gumbel-Softmax Flow Matching with Straight-Through Guidance for Controllable Biological Sequence Generation**
 *Sophia Tang, Yinuo Zhang, Alexander Tong, Pranam Chatterjee*\
  Arxiv 2025/03. [[Paper](https://arxiv.org/abs/2503.17361)] 
